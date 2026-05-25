@@ -1,0 +1,133 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}   
+
+:root{
+    --radio-card: 8%;
+    --borde: 8%;
+    --margen: 15px;
+    --letra: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 1rem;
+}
+.card{
+    background-color: rgb(253, 235, 238);
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius:var(--radio-card);
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transition: 0.5s;
+}
+.card:hover{
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transform: scale(1.02);
+}
+.fresa{
+    color: rgb(107, 35, 47);
+}
+.imagen{
+    width: 250px;
+    height: auto;
+    border-radius: 2%;
+
+}
+.boton{
+    background-color: rgb(247, 155, 170);
+    width: 100px;
+    height: 30px;
+    margin: var(--margen);
+    border: none;
+    border-radius: var(--borde);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.boton:hover{
+    background-color: rgba(163, 49, 68, 0.986);
+}
+.card2{
+    background-color: rgb(255, 93, 17);
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius:var(--radio-card);
+    margin: 3%;
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transition: 0.5s;
+}
+.card2:hover{
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transform: scale(1.02);
+}
+.imagenh{
+    width: 50%;
+    height: auto;
+    border-radius: 2%
+}
+.burger{
+    color: rgb(99, 38, 22);
+}
+.botonh{
+    background-color: rgb(211, 42, 0);
+    width: 100px;
+    height: 30px;
+    margin: var(--margen);
+    border: none;
+    border-radius: var(--borde);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.botonh:hover{
+    background-color: rgb(175, 37, 2);
+}
+
+.card3{
+    background-color: rgb(239, 212, 255);
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius:var(--radio-card);
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transition: 0.5s;
+}
+.card3:hover{
+    box-shadow: 5px 5px 5px rgb(180, 179, 179);
+    transform: scale(1.02);
+}
+.imageng{
+    width: 50%;
+    height: auto;
+    border-radius: 2%
+}
+.soda{
+    color: rgb(135, 30, 145);
+}
+.botong{
+    background-color: rgb(147, 117, 175);
+    width: 100px;
+    height: 30px;
+    margin: var(--margen);
+    border: none;
+    border-radius: var(--borde);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.botong:hover{
+    background-color: rgb(150, 42, 150);
+}
